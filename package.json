@@ -1,0 +1,31 @@
+{
+  "name": "rag_node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "serve": "serve -s public",
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@langchain/community": "^0.0.49",
+    "@langchain/core": "^0.1.63",
+    "@langchain/openai": "^0.0.14",
+    "body-parser": "^2.2.0",
+    "csv-parse": "^6.1.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "langchain": "^0.1.33",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "serve": "^14.2.5"
+  }
+}

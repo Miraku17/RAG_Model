@@ -1,0 +1,24 @@
+Property Name,Unit,Bed/Bath,Available On,Last Move Out,Days Vacant,Next Move In,Rent Ready,Posted To Website,Posted To Internet,Scheduled Rent,Unit Status,Ready For Showing On,Unit Turn Target Date
+
+S0002 - 101 Maple,D2,2/1.00,10/10/2025,09/30/2025,50,,No,Yes,Yes,"1,600.00",Vacant-Unrented,10/10/2025,10/10/2025
+S0020 - 31 Park,1N,1/2.00,,,0,,No,No,No,"1,800.00",Vacant-Unrented,11/14/2025,
+S0020 - 31 Park,1S,2/1.00,,,0,,No,No,No,"1,800.00",Vacant-Unrented,11/14/2025,
+S0020 - 31 Park,2N,2/1.00,,,0,,No,No,No,"1,850.00",Vacant-Unrented,11/14/2025,
+S0020 - 31 Park,2S,2/1.00,,,0,,No,No,No,"1,800.00",Vacant-Unrented,11/14/2025,
+S0020 - 31 Park,3N,2/1.00,,,0,,No,No,No,"1,800.00",Vacant-Unrented,,
+S0020 - 31 Park,3S,2/1.00,,,0,,No,No,No,"1,800.00",Vacant-Unrented,,
+S0022 - 83 Park,COM 85 Park,0,07/10/2025,06/30/2025,142,,No,No,No,"2,500.00",Vacant-Unrented,07/10/2025,07/10/2025
+S0001 - 90 Park St,6,4/1.00,10/01/2025,10/02/2025,48,,Yes,Yes,Yes,"2,450.00",Vacant-Unrented,,10/12/2025
+S0001 - 90 Park St,8,2/1.00,11/11/2025,11/01/2025,18,,Yes,Yes,Yes,"1,650.00",Vacant-Unrented,11/11/2025,11/11/2025
+S0002 - 101 Maple,B1 - B,,06/01/2025,04/30/2025,203,,Yes,No,No,800.00,Vacant-Unrented,05/10/2025,05/10/2025
+S0002 - 101 Maple,B4 - B,,09/10/2025,10/27/2025,23,,Yes,No,No,800.00,Vacant-Unrented,11/11/2022,11/06/2025
+S0002 - 101 Maple,C1 - A,,09/10/2025,08/31/2025,80,,Yes,Yes,Yes,800.00,Vacant-Unrented,09/10/2025,09/10/2025
+S0002 - 101 Maple,C1 - C,,11/01/2025,07/05/2025,137,,Yes,Yes,Yes,800.00,Vacant-Unrented,04/20/2024,07/15/2025
+S0002 - 101 Maple,Retail 3,,,10/31/2025,19,,Yes,No,No,500.00,Vacant-Unrented,,11/10/2025
+S0003 - 222 Maple,2S,2/1.00,09/19/2025,09/10/2025,70,,Yes,Yes,Yes,"1,650.00",Vacant-Unrented,09/12/2025,09/20/2025
+S0015 - 165 Westland,1B,0/1.00,06/15/2025,,0,,Yes,Yes,Yes,"1,300.00",Vacant-Unrented,08/01/2025,
+S0015 - 165 Westland,3C,4/1.50,10/18/2025,10/08/2025,42,,Yes,Yes,Yes,"2,450.00",Vacant-Unrented,10/18/2025,10/18/2025
+S0016 - 1721 Main,1731,4/2.00,,08/20/2025,91,12/01/2025,Yes,No,No,"2,450.00",Vacant-Rented,08/20/2025,08/30/2025
+S0019 - 93 Maple,Retail,,,02/01/2024,657,,Yes,No,No,,Vacant-Unrented,,02/11/2024
+
+Total,,,,,,,,,,"30,600.00",,,

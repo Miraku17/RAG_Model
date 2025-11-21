@@ -1,0 +1,58 @@
+
+**1. UID Generation Rule:**
+
+The unique identifier format is: `{PropertyCode}_{UnitNumber}`
+
+Examples: `S0002_D2`, `S0020_1N`, `S0020_1S`
+
+The property code is extracted from the "Property Name" column (the part before the dash). So "S0002 - 101 Maple" becomes `S0002`, then combine with the "Unit" column.
+
+My master Excel file (attached: `Databook_Units_111925.xlsx`) already has these UIDs in a column. The daily CSV (attached: `unit_vacancy_detail20251119.csv`) needs a simple script to generate them using the logic above.
+
+**2. Daily Update Trigger - Email Ingestion:**
+
+The CSV comes via email daily. I need the system to:
+- Accept the CSV from a forwarded email (I can forward to a specific address or you can set up email parsing)
+- Extract the attachment
+- Run the UID generation + upsert script to Supabase
+- Ideally automated so I don't have to manually save files anywhere
+
+If there's a simpler approach (like forwarding to a webhook or using a service like Zapier/Make to trigger the update), I'm open to that too.
+
+**3. Master Data Updates - Ad Hoc:**
+
+My big Excel file (the Databook) changes occasionally when I add new properties or update static unit features. I'll manually export and re-upload when that happens - probably monthly or when significant changes occur. This contains persistent info like amenities, square footage, property details that don't change daily.
+
+**Database Structure:**
+
+Based on the two files, here's what I'm thinking:
+
+**Table 1: `units_master`** (from Databook Excel - one-time upload, updated ad-hoc)
+- All the static unit information from my master file
+- This includes property details, unit features, amenities, etc.
+
+**Table 2: `units_vacancy`** (from daily CSV - updated daily)
+- unit_id (the generated UID for merging)
+- All columns from the daily CSV: Available On, Last Move Out, Days Vacant, Next Move In, Rent Ready, Posted To Website, Posted To Internet, Scheduled Rent, Unit Status, Ready For Showing On, Unit Turn Target Date
+- updated_at timestamp
+
+The RAG agent queries by joining these tables at runtime.
+
+**What the RAG Agent Needs to Answer:**
+
+Typical questions from website visitors:
+- "What 2BR units are available?"
+- "Do you have any Section 8 units ready now?"
+- "When is Unit D2 at 101 Maple available?"
+- "Show me units available this week"
+
+**Deliverable:**
+
+Embeddable chat widget (just a `<script>` tag I can drop into my website). I'll handle the AppFolio integration later.
+
+**Files attached:**
+1. `unit_vacancy_detail20251119.csv` - Example of the daily CSV I receive via email
+2. `Databook_Units_111925.xlsx` - My master data file with all unit information
+
+Let me know if you need any clarification on the data structure or have questions about the columns!
+
